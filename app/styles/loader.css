@@ -1,0 +1,242 @@
+/* Original EmotradeX loading states — route loader (`.ld`) + bot showroom skeleton (`.sr-sk`).
+   Geometry, sizing, and animation timings are copied from the original app; accent colours are
+   mapped to this project's warm palette tokens. */
+
+.ld {
+  min-height: 70vh;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 22px;
+  padding: 40px 20px;
+}
+.ld-orb {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  display: grid;
+  place-items: center;
+}
+.ld-logo {
+  width: 56px;
+  height: 56px;
+  position: relative;
+  z-index: 2;
+  filter: drop-shadow(0 0 14px rgba(var(--acc-rgb), .49));
+  animation: ld-float 2.6s ease-in-out infinite;
+}
+.ld-box {
+  stroke: rgba(var(--acc-rgb), .9);
+  stroke-width: 1.6;
+  opacity: .9;
+}
+.ld-wave {
+  stroke: var(--ap-green);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-dasharray: 60;
+  stroke-dashoffset: 60;
+  animation: ld-draw 1.8s ease-in-out infinite;
+}
+.ld-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px solid rgba(var(--acc-rgb), .495);
+  animation: ld-ripple 2.4s cubic-bezier(.2, .6, .3, 1) infinite;
+  opacity: 0;
+}
+.ld-ring.r2 {
+  animation-delay: .8s;
+  border-color: color-mix(in srgb, var(--ap-green) 50%, transparent);
+}
+.ld-ring.r3 {
+  animation-delay: 1.6s;
+}
+.ld-orb:before {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, transparent 0 60%, var(--ap-cyan) 85%, var(--ap-violet) 100%);
+  -webkit-mask: radial-gradient(circle, transparent 58%, #000 60%);
+  mask: radial-gradient(circle, transparent 58%, #000 60%);
+  animation: ld-spin 1.4s linear infinite;
+}
+.ld-tide {
+  width: 220px;
+  height: 28px;
+  overflow: hidden;
+  border-radius: 99px;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 20%, #000 80%, transparent);
+  mask: linear-gradient(90deg, transparent, #000 20%, #000 80%, transparent);
+}
+.ld-tide svg {
+  width: 300%;
+  height: 100%;
+  display: block;
+}
+.ld-tide .t1 {
+  fill: color-mix(in srgb, var(--ap-cyan) 55%, transparent);
+  animation: ld-slide 2.2s linear infinite;
+}
+.ld-tide .t2 {
+  fill: color-mix(in srgb, var(--ap-green) 40%, transparent);
+  animation: ld-slide 3.4s linear infinite reverse;
+}
+.ld-tide path {
+  transform-box: fill-box;
+}
+.ld-t {
+  margin: 0;
+  font-family: var(--font-mono), monospace;
+  font-size: 12px;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.ld-dots b {
+  font-weight: 400;
+  animation: ld-blink 1.2s infinite;
+}
+.ld-dots b:nth-child(2) {
+  animation-delay: .2s;
+}
+.ld-dots b:nth-child(3) {
+  animation-delay: .4s;
+}
+@keyframes ld-spin {
+  to { transform: rotate(1turn); }
+}
+@keyframes ld-ripple {
+  0% { transform: scale(.45); opacity: .9; }
+  to { transform: scale(1.25); opacity: 0; }
+}
+@keyframes ld-draw {
+  0% { stroke-dashoffset: 60; }
+  55%, 80% { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: -60; }
+}
+@keyframes ld-float {
+  0%, to { transform: translateY(2px) scale(.97); }
+  50% { transform: translateY(-3px) scale(1.04); }
+}
+@keyframes ld-slide {
+  to { transform: translateX(-33.33%); }
+}
+@keyframes ld-blink {
+  0%, to { opacity: .15; }
+  50% { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ld-dots b,
+  .ld-logo,
+  .ld-orb:before,
+  .ld-ring,
+  .ld-tide path,
+  .ld-tide .t1,
+  .ld-tide .t2 {
+    animation: none;
+  }
+  .ld-wave {
+    stroke-dashoffset: 0;
+  }
+  .ld-ring.r1 {
+    opacity: .5;
+    transform: scale(.9);
+  }
+}
+
+/* Bot showroom skeleton — original `.sr-sk` structure and shimmer. */
+@keyframes sr-skel {
+  to { background-position: -200% 0; }
+}
+.sr-sk {
+  --sk: color-mix(in srgb, var(--fg) 7%, transparent);
+  --sk2: color-mix(in srgb, var(--fg) 3%, transparent);
+}
+.sr-sk .b {
+  display: block;
+  border-radius: 12px;
+  background: linear-gradient(90deg, var(--sk) 20%, var(--sk2) 50%, var(--sk) 80%);
+  background-size: 200% 100%;
+  animation: sr-skel 1.2s linear infinite;
+}
+.sr-sk-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin: 6px 0 14px;
+}
+.sr-sk-card {
+  border-radius: 28px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  overflow: hidden;
+  margin-top: 14px;
+}
+.sr-sk-card .stage {
+  height: 236px;
+  border-radius: 0;
+}
+.sr-sk-card .body {
+  display: grid;
+  gap: 10px;
+  padding: 14px 16px 16px;
+}
+.sr-sk-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.sr-sk-minis {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+.sr-sk-minis .sr-sk-card {
+  margin-top: 0;
+  border-radius: 24px;
+}
+.sr-sk-minis .stage {
+  height: 160px;
+}
+.sr-sk-minis .body {
+  gap: 7px;
+  padding: 10px 12px 12px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .sr-sk * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Bot detail skeleton — original `.bd-skel` shimmer layered on the existing `.bd-page` geometry. */
+@keyframes bd-shimmer {
+  to { background-position: -200% 0; }
+}
+.etx-orig .bd-page.bd-skel .b {
+  display: block;
+  border-radius: 12px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--fg) 7%, transparent) 20%, color-mix(in srgb, var(--fg) 3%, transparent) 50%, color-mix(in srgb, var(--fg) 7%, transparent) 80%);
+  background-size: 200% 100%;
+  animation: bd-shimmer 1.2s linear infinite;
+}
+.etx-orig .bd-page.bd-skel .bd-hero {
+  background: none;
+  box-shadow: none;
+  border: 0;
+}
+.etx-orig .bd-page.bd-skel .bd-hero .b {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+@media (prefers-reduced-motion: reduce) {
+  .etx-orig .bd-skel * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,139 @@
+@import "tailwindcss/theme.css";
+@import "tailwindcss/utilities.css";
+@import "./styles/tokens.css";
+@import "./styles/auth-art.css";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+@custom-variant hover (&:hover);
+
+@theme inline {
+  --font-sans: "Geist", "Geist Fallback", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --color-background: var(--background);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-info: var(--info);
+  --color-error: var(--error);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ap-ink);
+  --color-fg: var(--fg);
+  --color-muted: var(--ap-muted);
+  --color-dim: var(--dim);
+  --color-line: var(--ap-border);
+  --color-violet: var(--ap-violet);
+  --color-violet-soft: var(--ap-violet-soft);
+  --color-cyan: var(--ap-cyan);
+  --color-gold: var(--ap-gold);
+  --color-green: var(--ap-green);
+  --color-red: var(--ap-red);
+  --color-sky: var(--ap-sky);
+  --color-pink: var(--ap-pink);
+  --radius-card: var(--ap-r);
+  --radius-control: var(--ap-r-sm);
+  --shadow-sm: var(--ap-shadow-sm);
+  --shadow-card: var(--ap-shadow);
+  --shadow-lg: var(--ap-shadow-lg);
+  --ease-pw: cubic-bezier(.2, .8, .2, 1);
+  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+}
+
+/* Auth entry animation (was defined only in legacy auth stylesheet). */
+@keyframes as-in {
+  0% { opacity: 0; transform: translateY(14px); }
+}
+
+/* Base document styles — app design lives in ./styles/*.css */
+:root { --font-display: "Geist", "Geist Fallback", system-ui, -apple-system, "Segoe UI", sans-serif; }
+html { scroll-behavior: smooth; }
+body { min-height: 100dvh; background: var(--background); color: var(--text-primary); font-family: var(--font-display); }
+*, *::before, *::after { box-sizing: border-box; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font-family: inherit; }
+h1, h2, h3, h4 { margin: 0; letter-spacing: -.025em; color: var(--ap-ink); }
+p { margin: 0; }
+img { max-width: 100%; }
+button, a, [role="button"], summary, label { -webkit-tap-highlight-color: transparent; }
+a { touch-action: manipulation; }
+
+.etx-orig { min-height: 100dvh; }
+.etx-orig .msvg { display: contents; }
+
+/* Withdrawal history: notification-style expandable details */
+.etx-orig .wh-card .wh-x {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows .4s cubic-bezier(.2, .8, .2, 1);
+}
+.etx-orig .wh-card.open .wh-x { grid-template-rows: 1fr; }
+.etx-orig .wh-card .wh-x-in { overflow: hidden; min-height: 0; }
+.etx-orig .wh-card .wh-x-rows {
+  margin: 12px 0 0;
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--pw-row);
+  border: 1px solid var(--pw-line);
+}
+.etx-orig .wh-card .wh-x-rows > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12.5px;
+}
+.etx-orig .wh-card .wh-x-rows dt { color: var(--pw-sub); }
+.etx-orig .wh-card .wh-x-rows dd {
+  margin: 0;
+  font-weight: 700;
+  text-align: right;
+  color: var(--pw-ink);
+  font-feature-settings: "tnum";
+  font-variant-numeric: tabular-nums;
+}
+.etx-orig .wh-card .wh-chev { transition: transform .35s var(--pw-spring); }
+.etx-orig .wh-page .wh-card:hover { box-shadow: var(--pw-shadow); }
+
+/* Robot tap bubble (unscoped for login/signup/desktop; mobile scope lives in mobile.css) */
+.rb-bubble {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  z-index: 2;
+  color: var(--text-primary);
+  background: #fff;
+  font-weight: 800;
+  letter-spacing: -.01em;
+  line-height: 1.15;
+  white-space: nowrap;
+  font-size: clamp(11px, calc(var(--rb-size) * .075), 18px);
+  padding: .5em .85em;
+  border-radius: 1.2em;
+  box-shadow: 0 6px 18px rgba(82, 51, 33, .18), 0 0 0 1.5px rgba(200, 133, 100, .14);
+  pointer-events: none;
+  animation: rb-bub .34s cubic-bezier(.3, 1.7, .5, 1) both;
+}
+.rb-bubble::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -.42em;
+  width: .9em;
+  height: .9em;
+  background: #fff;
+  transform: translateX(-50%) rotate(45deg);
+  border-radius: 0 0 .2em 0;
+  box-shadow: 3px 3px 4px rgba(82, 51, 33, .07);
+}
+[data-theme=dark] .rb-bubble,
+[data-theme=dark] .rb-bubble::after { background: var(--secondary); color: var(--text-primary); }
+@keyframes rb-bub {
+  0% { transform: translate(-50%, -50%) scale(.4); opacity: 0; }
+  to { transform: translate(-50%, -78%) scale(1); opacity: 1; }
+}

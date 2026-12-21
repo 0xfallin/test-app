@@ -1,0 +1,437 @@
+/* Mobile SVG art rules extracted verbatim (warm palette) from mobile.css.
+   Scope: irreducible SVG scene/icon styling for msvgs.js artwork, capsule machine
+   SVG hooks, and shared Robot art states. Non-art class selectors are written as
+   :is([class~="..."],[class~="q-..."]) attribute selectors so only genuine art tokens are allowlisted.
+   Retained rules: 296; keyframes: 119. */
+
+.etx-orig :is([class~="avt-rb-in"],[class~="q-avt-rb-in"]) .rb-svg, .etx-orig :is([class~="avt-rb-in"],[class~="q-avt-rb-in"]) .rb-wrap {width:100%!important;height:auto!important}
+.etx-orig :is([class~="avt-rb-in"],[class~="q-avt-rb-in"]) .rb-shadow {display:none}
+@media (prefers-reduced-motion:no-preference) {
+  .etx-orig :is([class~="avt-rb-in"],[class~="q-avt-rb-in"]) .rb-blink {animation:rb-blink 4.4s infinite!important}
+}
+.etx-orig .rb-svg {display:block;overflow:visible;pointer-events:none}
+.etx-orig .rb-hit {pointer-events:all;cursor:pointer;fill:var(--rb-glow,#fff);fill-opacity:0;transition:fill-opacity .18s}
+@media (hover:hover) {
+  .etx-orig .rb-hit:hover {fill-opacity:.2}
+}
+.etx-orig .rb-hit:active {fill-opacity:.32}
+.etx-orig .rb-hits {opacity:1}
+.etx-orig .rb-float {animation:rb-float 3.2s ease-in-out infinite}
+.etx-orig .rb-float-hi {animation:rb-float-hi 2.6s ease-in-out infinite}
+@keyframes rb-float{0%,to{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes rb-float-hi{0%,to{transform:translateY(-4px)}50%{transform:translateY(-15px)}}
+.etx-orig .rb-shadow {transform-origin:120px 246px;animation:rb-shadow 3.2s ease-in-out infinite}
+.etx-orig .rb-hover .rb-shadow {animation:rb-shadow 2.6s ease-in-out infinite}
+@keyframes rb-shadow{0%,to{transform:scale(1);opacity:1}50%{transform:scale(.84);opacity:.65}}
+.etx-orig .rb-breathe {transform-origin:120px 244px;animation:rb-breathe 3.2s ease-in-out infinite}
+@keyframes rb-breathe{0%,to{transform:scale(1.018,.982)}50%{transform:scale(.992,1.012)}}
+.etx-orig .rb-head {animation:rb-head 5.6s ease-in-out infinite}
+@keyframes rb-head{0%,to{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+.etx-orig .rb-armL {animation:rb-armL 3.2s ease-in-out infinite}
+.etx-orig .rb-armR {animation:rb-armR 3.2s ease-in-out infinite}
+@keyframes rb-armL{0%,to{transform:rotate(0)}50%{transform:rotate(7deg)}}
+@keyframes rb-armR{0%,to{transform:rotate(0)}50%{transform:rotate(-7deg)}}
+.etx-orig .rb-wave {animation:rb-wave 2.4s ease-in-out infinite}
+@keyframes rb-wave{0%,to{transform:rotate(0)}20%{transform:rotate(-14deg)}35%{transform:rotate(6deg)}50%{transform:rotate(-12deg)}65%{transform:rotate(0)}}
+.etx-orig .rb-blink {transform-box:fill-box;transform-origin:center;animation:rb-blink 4.4s infinite}
+@keyframes rb-blink{0%,91%,to{transform:scaleY(1)}93.5%,95%{transform:scaleY(.08)}}
+.etx-orig .rb-pop {transform-box:fill-box;transform-origin:center;animation:rb-pop .38s cubic-bezier(.3,1.7,.5,1)}
+@keyframes rb-pop{0%{transform:scale(.55)}to{transform:scale(1)}}
+.etx-orig .rb-beat {transform-box:fill-box;transform-origin:center;animation:rb-beat .9s ease-in-out infinite}
+@keyframes rb-beat{0%,to{transform:scale(1)}50%{transform:scale(1.16)}}
+@keyframes rb-spin{to{transform:rotate(1turn)}}
+.etx-orig .rb-sway {animation:rb-sway 2.8s ease-in-out infinite}
+.etx-orig .rb-sway2 {animation:rb-sway 3.4s ease-in-out infinite reverse}
+@keyframes rb-sway{0%,to{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+.etx-orig .rb-wob {animation:rb-wob 1.8s ease-in-out infinite}
+@keyframes rb-wob{0%,to{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.etx-orig .rb-scan {animation:rb-scan 4s ease-in-out infinite}
+@keyframes rb-scan{0%,to{transform:rotate(-8deg)}45%,55%{transform:rotate(12deg)}}
+.etx-orig .rb-led {animation:rb-led 1.4s steps(1) infinite}
+@keyframes rb-led{0%,to{opacity:1}50%{opacity:.25}}
+.etx-orig .rb-glowp {transform-box:fill-box;transform-origin:center;animation:rb-glowp 1.6s ease-in-out infinite}
+@keyframes rb-glowp{0%,to{opacity:.55;transform:scale(.85)}50%{opacity:1;transform:scale(1.15)}}
+.etx-orig .rb-eq {transform-box:fill-box;transform-origin:center bottom;animation:rb-eq .9s ease-in-out infinite alternate}
+@keyframes rb-eq{0%{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.etx-orig .rb-prop {animation:rb-prop .32s linear infinite}
+@keyframes rb-prop{0%{transform:scaleX(1)}50%{transform:scaleX(-1)}to{transform:scaleX(1)}}
+.etx-orig .rb-flame {animation:rb-flame .16s ease-in-out infinite alternate}
+@keyframes rb-flame{0%{transform:scale(.86,.8);opacity:.85}to{transform:scale(1.08,1.12);opacity:1}}
+.etx-orig .rb-flapL {animation:rb-flapL .9s ease-in-out infinite}
+@keyframes rb-flapL{0%,to{transform:rotate(-10deg)}50%{transform:rotate(16deg)}}
+.etx-orig .rb-flapSlowL {animation:rb-flapSL 3.2s ease-in-out infinite}
+@keyframes rb-flapSL{0%,to{transform:rotate(-4deg)}50%{transform:rotate(7deg)}}
+.etx-orig .rb-hammer {animation:rb-hammer 1.6s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes rb-hammer{0%,to{transform:rotate(0)}24%{transform:rotate(-12deg)}32%{transform:rotate(10deg)}40%{transform:rotate(6deg)}60%{transform:rotate(0)}}
+.etx-orig .rb-spark {transform-box:fill-box;transform-origin:center;animation:rb-spark 1.6s ease-out infinite;opacity:0}
+@keyframes rb-spark{0%,29%{transform:translate(0) scale(1);opacity:0}32%{opacity:1}62%{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0}to{opacity:0}}
+.etx-orig .rb-arcs {animation:rb-burst 2.6s linear infinite}
+@keyframes rb-burst{0%,to{opacity:0}34%,4%{opacity:1}38%,56%{opacity:0}59%,72%{opacity:1}75%{opacity:0}}
+.etx-orig .rb-arcA {animation:rb-flick .22s steps(1) infinite}
+.etx-orig .rb-arcB {animation:rb-flick .22s steps(1) infinite reverse;animation-delay:-.11s}
+@keyframes rb-flick{0%{opacity:1}50%{opacity:0}}
+.etx-orig .rb-cape {animation:rb-cape 3.6s ease-in-out infinite}
+@keyframes rb-cape{0%,to{transform:skewX(-4deg) scaleX(1)}50%{transform:skewX(4deg) scaleX(1.04)}}
+.etx-orig .rb-capeB {animation:rb-cape 3.6s ease-in-out infinite;animation-delay:-.5s}
+.etx-orig .rb-fringe {animation:rb-fringe 1.8s ease-in-out infinite}
+@keyframes rb-fringe{0%,to{transform:skewX(-8deg)}50%{transform:skewX(8deg)}}
+.etx-orig .rb-aura {transform-box:fill-box;transform-origin:center;animation:rb-aura 3.2s ease-in-out infinite}
+@keyframes rb-aura{0%,to{transform:scale(.93);opacity:.75}50%{transform:scale(1.06);opacity:1}}
+.etx-orig .rb-rays {transform-box:fill-box;transform-origin:center;animation:rb-rays 24s linear infinite}
+@keyframes rb-rays{to{transform:rotate(1turn)}}
+.etx-orig .rb-crownglow {transform-box:fill-box;transform-origin:center;animation:rb-aura 2.2s ease-in-out infinite}
+.etx-orig .rb-shine {animation:rb-shine 4.2s ease-in-out infinite}
+@keyframes rb-shine{0%{transform:translateX(-90px) skewX(-22deg)}38%,to{transform:translateX(280px) skewX(-22deg)}}
+.etx-orig .rb-ember {transform-box:fill-box;transform-origin:center;animation:rb-ember 2.8s ease-out infinite;opacity:0}
+@keyframes rb-ember{0%{transform:translate(0) scale(1);opacity:0}15%{opacity:1}to{transform:translate(var(--dx),-92px) scale(.25);opacity:0}}
+.etx-orig .rb-twinkle {transform-box:fill-box;transform-origin:center;animation:rb-twinkle 2.4s ease-in-out infinite}
+@keyframes rb-twinkle{0%,to{transform:scale(0) rotate(0);opacity:0}45%,55%{transform:scale(1) rotate(45deg);opacity:1}}
+.etx-orig .rb-ox {animation:rb-ox 3s ease-in-out infinite alternate}
+@keyframes rb-ox{0%{transform:translateX(calc(var(--rx) * -1))}to{transform:translateX(var(--rx))}}
+.etx-orig .rb-oy {animation:rb-oy 3s ease-in-out infinite alternate}
+@keyframes rb-oy{0%{transform:translateY(calc(var(--ry) * -1)) scale(.5);opacity:.35}to{transform:translateY(var(--ry)) scale(1.1);opacity:1}}
+.etx-orig .rb-z {transform-box:fill-box;transform-origin:center;animation:rb-z 2.7s ease-out infinite;opacity:0}
+@keyframes rb-z{0%{transform:translate(0) scale(.5);opacity:0}20%{opacity:1}to{transform:translate(20px,-34px) scale(1.25);opacity:0}}
+.etx-orig .rb-sleep .rb-breathe, .etx-orig .rb-sleep .rb-float {animation-duration:4.8s}
+.etx-orig .rb-sleep .rb-head {animation:rb-nod 4.8s ease-in-out infinite}
+@keyframes rb-nod{0%,to{transform:rotate(5deg) translateY(2px)}50%{transform:rotate(7deg) translateY(4px)}}
+.etx-orig .rb-dizzy .rb-head {animation:rb-woozy .7s ease-in-out infinite}
+@keyframes rb-woozy{0%,to{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+.etx-orig .rb-starbob {animation:rb-starbob 2.4s ease-in-out infinite}
+@keyframes rb-starbob{0%,to{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.etx-orig .rb-starspin {transform-box:fill-box;transform-origin:center;animation:rb-starspin 6s linear infinite}
+@keyframes rb-starspin{to{transform:rotate(1turn)}}
+.etx-orig .rb-act-head .rb-head {animation:rb-bonk .6s cubic-bezier(.3,.7,.4,1)}
+@keyframes rb-bonk{0%{transform:scale(1)}18%{transform:scale(1.12,.8)}42%{transform:scale(.93,1.1) rotate(-3deg)}66%{transform:scale(1.04,.96) rotate(2deg)}to{transform:scale(1)}}
+.etx-orig .rb-act-belly .rb-breathe {animation:rb-jiggle .75s ease-out}
+@keyframes rb-jiggle{0%{transform:scale(1)}15%{transform:scale(1.08,.92)}30%{transform:scale(.95,1.05)}45%{transform:scale(1.05,.95)}60%{transform:scale(.98,1.02)}80%{transform:scale(1.02,.98)}to{transform:scale(1)}}
+.etx-orig .rb-act-handL .rb-limbL {animation:rb-hiL .9s ease-in-out}
+.etx-orig .rb-act-handR .rb-limbR {animation:rb-hiR .9s ease-in-out}
+@keyframes rb-hiL{0%,to{transform:rotate(0)}22%{transform:rotate(62deg)}40%{transform:rotate(44deg)}58%{transform:rotate(62deg)}76%{transform:rotate(44deg)}}
+@keyframes rb-hiR{0%,to{transform:rotate(0)}22%{transform:rotate(-62deg)}40%{transform:rotate(-44deg)}58%{transform:rotate(-62deg)}76%{transform:rotate(-44deg)}}
+.etx-orig .rb-actbox {transform-origin:120px 244px}
+.etx-orig .rb-act-footL .rb-actbox, .etx-orig .rb-act-footR .rb-actbox {animation:rb-hop .6s cubic-bezier(.3,.7,.4,1)}
+@keyframes rb-hop{0%{transform:scale(1.1,.88)}25%{transform:translateY(-22px) scale(.94,1.08)}50%{transform:translateY(0) scale(1.12,.88)}70%{transform:translateY(-6px) scale(.98,1.02)}to{transform:none}}
+.etx-orig .rb-sprout.rb-act-acc .rb-acc {animation:rb-leaf .9s ease-in-out}
+@keyframes rb-leaf{0%,to{transform:rotate(0)}15%{transform:rotate(-24deg)}35%{transform:rotate(20deg)}55%{transform:rotate(-14deg)}75%{transform:rotate(8deg)}}
+.etx-orig .rb-radar.rb-act-acc .rb-acc {animation:rb-swivel 1s ease-in-out}
+@keyframes rb-swivel{0%,to{transform:rotate(0)}25%{transform:rotate(-30deg)}60%{transform:rotate(34deg)}80%{transform:rotate(-6deg)}}
+.etx-orig .rb-radar.rb-act-acc .rb-led {animation-duration:.18s}
+.etx-orig .rb-zippy.rb-act-acc .rb-acc {animation:rb-prop .07s linear infinite}
+.etx-orig .rb-zippy.rb-act-acc .rb-actbox {animation:rb-lift 1.2s cubic-bezier(.4,0,.3,1)}
+.etx-orig .rb-zippy.rb-act-acc .rb-flame {animation-duration:.06s}
+@keyframes rb-lift{0%{transform:none}35%,60%{transform:translateY(-30px)}to{transform:none}}
+.etx-orig .rb-forge.rb-act-acc .rb-acc {animation:rb-hatpop .75s cubic-bezier(.3,.7,.4,1)}
+@keyframes rb-hatpop{0%,to{transform:none}30%{transform:translateY(-30px) rotate(-10deg)}55%{transform:translateY(-12px) rotate(6deg)}75%{transform:translateY(2px)}}
+.etx-orig .rb-volt.rb-act-acc .rb-arcs {animation:rb-zapon 1s steps(1)}
+@keyframes rb-zapon{0%,to{opacity:1}}
+.etx-orig .rb-volt.rb-act-acc .rb-acc {animation:rb-shake .12s linear infinite}
+@keyframes rb-shake{0%,to{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+.etx-orig .rb-nova.rb-act-acc .rb-acc {animation:rb-flare 1s ease-out}
+@keyframes rb-flare{0%,to{transform:none}30%{transform:scaleX(1.35) skewX(-10deg)}60%{transform:scaleX(1.15) skewX(8deg)}}
+.etx-orig .rb-nova.rb-act-acc2 .rb-acc2 {animation:rb-starhop .8s cubic-bezier(.3,.7,.4,1)}
+@keyframes rb-starhop{0%,to{transform:none}35%{transform:translateY(-16px)}}
+.etx-orig .rb-titan.rb-act-acc .rb-acc {animation:rb-crownpop .8s cubic-bezier(.3,1.5,.5,1)}
+@keyframes rb-crownpop{0%,to{transform:none}30%{transform:translateY(-12px) scale(1.12)}}
+.etx-orig .rb-titan.rb-act-acc .rb-crownglow {animation:rb-flash .8s ease-out}
+@keyframes rb-flash{0%{transform:scale(1);opacity:1}40%{transform:scale(2.1);opacity:1}to{transform:scale(1);opacity:.7}}
+.etx-orig .rb-admiral.rb-act-acc .rb-acc {animation:rb-tip .9s ease-in-out}
+@keyframes rb-tip{0%,to{transform:none}30%,60%{transform:translate(-4px,-12px) rotate(-16deg)}}
+.etx-orig .rb-act-acc2 .rb-acc2 {animation:rb-flapL .3s ease-in-out 3}
+.etx-orig .rb-tier-premium.rb-act .rb-aura {animation:rb-aurahit .9s ease-out}
+@keyframes rb-aurahit{0%{transform:scale(.9);opacity:.8}35%{transform:scale(1.3);opacity:1}to{transform:scale(1);opacity:.85}}
+.etx-orig .rb-tier-premium.rb-act .rb-shine {animation:rb-shine 1.1s ease-in-out}
+@media (prefers-reduced-motion:reduce) {
+  .etx-orig .rb-ember, .etx-orig .rb-spark, .etx-orig .rb-z {opacity:0}
+  .etx-orig .rb-twinkle {opacity:.8}
+  .etx-orig .rb-wrap.rb-working .rb-breathe {animation:rb-breathe 5s ease-in-out infinite!important}
+  .etx-orig .rb-wrap.rb-working .rb-w-track {animation:rb-w-track 6s ease-in-out infinite!important}
+  .etx-orig .rb-wrap.rb-working .rb-w-coin {animation:rb-w-glow-in 5s ease-in-out infinite!important}
+  .etx-orig .rb-wrap.rb-working .rb-w-sweep {animation:rb-spin 6s linear infinite!important}
+  .etx-orig .rb-wrap.rb-working .rb-w-arc, .etx-orig .rb-wrap.rb-working .rb-w-blip {animation:rb-w-glint 4s ease-in-out infinite!important}
+  .etx-orig .rb-wrap.rb-working :is([class~="rb-w-drop"],[class~="q-rb-w-drop"]), .etx-orig .rb-wrap.rb-working .rb-w-drop2, .etx-orig .rb-wrap.rb-working .rb-w-ring, .etx-orig .rb-wrap.rb-working .rb-w-spark, .etx-orig .rb-wrap.rb-working .rb-w-speed {animation:rb-w-glint 4.4s ease-in-out infinite!important}
+  .etx-orig .rb-wrap.rb-working .rb-w-charge {animation:rb-w-charge 5s ease-in-out infinite!important}
+  .etx-orig .rb-wrap.rb-working .rb-w-pulse, .etx-orig .rb-wrap.rb-working .rb-w-zap {animation:rb-w-soft 4s ease-in-out infinite!important}
+  .etx-orig .rb-wrap.rb-working .rb-w-wheel {animation:rb-w-wheel 10s cubic-bezier(.45,0,.55,1) infinite!important}
+  .etx-orig .rb-wrap.rb-working .rb-twinkle {animation:rb-w-glint 4s ease-in-out infinite!important}
+}
+@keyframes rb-w-glint{0%,to{opacity:0}40%,60%{opacity:.85}}
+@keyframes rb-w-glow-in{0%,30%{opacity:0}50%,80%{opacity:1}to{opacity:0}}
+@keyframes rb-w-soft{0%,to{opacity:.45}50%{opacity:1}}
+.etx-orig .rb-w-fx {opacity:0}
+.etx-orig .rb-w-track {animation:rb-w-track 5.2s ease-in-out infinite}
+@keyframes rb-w-track{0%,18%,to{transform:translateX(0)}28%,44%{transform:translateX(-5px)}56%,72%{transform:translateX(5px)}82%{transform:translateX(0)}}
+.etx-orig .rb-w-coin {transform-box:fill-box;transform-origin:center;animation:rb-w-coin 4.2s ease-out infinite}
+@keyframes rb-w-coin{0%,62%{transform:translateY(8px) scale(.4);opacity:0}68%{transform:translateY(0) scale(1.1);opacity:1}74%{transform:translateY(-4px) scale(1)}92%{opacity:1}to{transform:translateY(-26px) scale(.9);opacity:0}}
+.etx-orig .rb-w-sweep {animation:rb-spin 2.4s linear infinite}
+.etx-orig .rb-w-blip {animation:rb-w-blip 2.4s ease-out infinite}
+@keyframes rb-w-blip{0%{opacity:0}6%{opacity:1}60%{opacity:.15}to{opacity:0}}
+.etx-orig .rb-w-ring {animation:rb-w-ring 1.8s ease-out infinite}
+@keyframes rb-w-ring{0%{transform:translateY(4px) scale(.5);opacity:0}25%{opacity:1}to{transform:translateY(-22px) scale(1.4);opacity:0}}
+.etx-orig .rb-wm-zippy {animation:rb-w-zip 1.6s ease-in-out infinite alternate}
+@keyframes rb-w-zip{0%{transform:translateX(-12px) rotate(-3deg)}to{transform:translateX(12px) rotate(3deg)}}
+.etx-orig .rb-w-speed {transform-box:fill-box;animation:rb-w-speed .75s linear infinite}
+@keyframes rb-w-speed{0%{transform:translateX(16px) scaleX(.4);opacity:0}30%{opacity:1}to{transform:translateX(-18px) scaleX(1);opacity:0}}
+.etx-orig .rb-w-bob {animation:rb-starbob .8s ease-in-out infinite}
+.etx-orig .rb-w-hammer {animation:rb-w-hammer 1.1s cubic-bezier(.5,0,.6,1) infinite}
+@keyframes rb-w-hammer{0%,to{transform:rotate(-46deg)}38%{transform:rotate(-52deg)}50%{transform:rotate(4deg)}58%{transform:rotate(-4deg)}}
+.etx-orig .rb-w-spark {transform-box:fill-box;transform-origin:center;animation:rb-w-spark 1.1s ease-out infinite}
+@keyframes rb-w-spark{0%,48%{transform:translate(0) scale(1);opacity:0}52%{opacity:1}86%{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0}to{opacity:0}}
+.etx-orig .rb-w-arc {animation:rb-w-arc 1.1s steps(1) infinite}
+@keyframes rb-w-arc{0%,40%,to{opacity:0}22%,8%{opacity:1}14%{opacity:.2}}
+.etx-orig .rb-w-charge {animation:rb-w-charge 2.6s ease-in-out infinite}
+@keyframes rb-w-charge{0%{transform:scaleY(.12)}80%,92%{transform:scaleY(1)}to{transform:scaleY(.12)}}
+.etx-orig .rb-w-zap {animation:rb-beat .9s ease-in-out infinite}
+.etx-orig .rb-w-pulse {animation:rb-w-pulse 2.8s ease-in-out infinite}
+@keyframes rb-w-pulse{0%,to{transform:scale(.88);opacity:.12}50%{transform:scale(1.04);opacity:.28}}
+.etx-orig .rb-wm-titan {transform-origin:120px 246px;animation:rb-w-stomp 1.6s cubic-bezier(.4,0,.5,1) infinite}
+@keyframes rb-w-stomp{0%,to{transform:none}25%{transform:translateY(-12px) scale(.97,1.03)}42%{transform:translateY(0) scale(1.06,.94)}52%{transform:scale(.99,1.01)}62%{transform:none}}
+.etx-orig .rb-w-drop2 {animation:rb-w-drop2 1.6s cubic-bezier(.5,0,.8,.6) infinite}
+@keyframes rb-w-drop2{0%{transform:translateY(-60px);opacity:0}15%{opacity:1}42%,80%{transform:translateY(0);opacity:1}to{transform:translateY(0);opacity:0}}
+.etx-orig .rb-w-dust {transform-box:fill-box;animation:rb-w-dust 1.6s ease-out infinite}
+@keyframes rb-w-dust{0%,40%{transform:translate(0) scale(.4);opacity:0}44%{opacity:.9}75%{transform:translate(var(--dx),-6px) scale(1.5);opacity:0}to{opacity:0}}
+.etx-orig .rb-wm-admiral, .etx-orig .rb-wm-forge, .etx-orig .rb-wm-nova, .etx-orig .rb-wm-radar, .etx-orig :is([class~="rb-wm-sprout"],[class~="q-rb-wm-sprout"]), .etx-orig .rb-wm-volt {transform-origin:120px 246px}
+.etx-orig .rb-wm-radar {animation:rb-w-scan 2.4s ease-in-out infinite alternate}
+@keyframes rb-w-scan{0%{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+.etx-orig .rb-wm-forge {animation:rb-w-strike 1.1s cubic-bezier(.5,0,.6,1) infinite}
+@keyframes rb-w-strike{0%,to{transform:none}38%{transform:translateY(-4px) rotate(-3deg)}50%{transform:translateY(3px) rotate(3deg) scale(1.03,.97)}62%{transform:none}}
+.etx-orig .rb-wm-volt {animation:rb-w-buzz .9s steps(2) infinite}
+@keyframes rb-w-buzz{0%,to{transform:translate(0)}25%{transform:translate(-1.6px,1px)}50%{transform:translate(1.6px,-1px)}75%{transform:translate(-1px,-1.4px)}}
+.etx-orig .rb-wm-nova {animation:rb-w-sway 3.4s ease-in-out infinite}
+.etx-orig .rb-wm-admiral {animation:rb-w-sway 5s ease-in-out infinite}
+@keyframes rb-w-sway{0%,to{transform:rotate(-3.5deg)}50%{transform:rotate(3.5deg)}}
+.etx-orig .rb-w-wheel {animation:rb-w-wheel 5s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes rb-w-wheel{0%{transform:rotate(0)}50%{transform:rotate(200deg)}to{transform:rotate(1turn)}}
+.etx-orig .rb-w-fall {transform-box:fill-box;transform-origin:center;animation:rb-w-fall 2.4s ease-in infinite}
+@keyframes rb-w-fall{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:1}80%{opacity:1}to{transform:translateY(118px) rotate(200deg);opacity:0}}
+.etx-orig .rb-3d-load .rb-svg {opacity:0;animation:rb3d-reveal .3s ease 1.2s forwards}
+@keyframes rb3d-reveal{to{opacity:1}}
+@media (prefers-reduced-motion:reduce) {
+  .etx-orig .rb-3d-load .rb-svg {opacity:1}
+}
+.etx-orig .mh-sky {position:relative;height:200px}
+.etx-orig .mh-scene {position:absolute;inset:0;width:100%;height:100%;display:block}
+.etx-orig .mh-sky-a {stop-color:var(--sky-a)}
+.etx-orig .mh-sky-b {stop-color:var(--sky-b)}
+.etx-orig .mh-hill {transition:fill .6s}
+.etx-orig .mh-hill:is([class~="back"],[class~="q-back"]) {fill:var(--hill-back)}
+.etx-orig .mh-hill:is([class~="mid"],[class~="q-mid"]) {fill:var(--hill-mid)}
+.etx-orig .mh-hill:is([class~="front"],[class~="q-front"]) {fill:var(--h2-card)}
+.etx-orig .mh-cloud {fill:var(--cloud)}
+.etx-orig .mh-drift:is([class~="a"],[class~="q-a"]) {animation:mh-drift 46s ease-in-out infinite alternate}
+.etx-orig .mh-drift:is([class~="b"],[class~="q-b"]) {animation:mh-drift 34s ease-in-out -12s infinite alternate-reverse}
+@keyframes mh-drift{0%{transform:translateX(-18px)}to{transform:translateX(46px)}}
+.etx-orig .mh-orb {position:absolute;width:72px;height:72px;overflow:visible;pointer-events:none}
+.etx-orig .mh-halo {fill:none;stroke:var(--sun-ring);stroke-width:1.4;stroke-dasharray:1.5 5;stroke-linecap:round;opacity:.9}
+.etx-orig .mh-halo:is([class~="moon"],[class~="q-moon"]) {stroke:#FFF4D6;opacity:.35}
+.etx-orig .mh-stars circle {fill:#FFFFFF;opacity:.85}
+.etx-orig .mh-stars .mh-tw {animation:mh-tw 4.8s ease-in-out infinite}
+@keyframes mh-tw{0%,to{opacity:.9}50%{opacity:.25}}
+.etx-orig .mh-cta-ic {width:24px;height:24px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.etx-orig .mh-cta-ic :is([class~="f"],[class~="q-f"]) {fill:#fff;stroke:none}
+@keyframes mh-hop{40%{transform:translateY(-4px) rotate(-8deg)}}
+.etx-orig :is([class~="h2-ring"],[class~="q-h2-ring"]) .r-track {stroke:var(--h2-soft)}
+.etx-orig :is([class~="h2-ring"],[class~="q-h2-ring"]):is([class~="empty"],[class~="q-empty"]) .r-track {stroke-dasharray:2 7;stroke-linecap:round;opacity:.9}
+.etx-orig :is([class~="h2-ring"],[class~="q-h2-ring"]) .r-seg {transition:stroke-dasharray 1s cubic-bezier(.22,.9,.24,1),stroke-dashoffset 1s cubic-bezier(.22,.9,.24,1),opacity .2s}
+.etx-orig :is([class~="h2-ring"],[class~="q-h2-ring"]) .s-perks {stroke:var(--mx-perks)}
+.etx-orig :is([class~="mx"],[class~="q-mx"]):is([class~="is-asleep"],[class~="q-is-asleep"]) .mh-scene {filter:saturate(.8)}
+@media (hover:hover) {
+  .etx-orig :is([class~="mx-cta"],[class~="q-mx-cta"]):hover .mh-cta-ic {animation:mh-hop .55s cubic-bezier(.3,1.6,.5,1)}
+}
+.etx-orig :is([class~="mx-cta"],[class~="q-mx-cta"]):is([class~="gold"],[class~="q-gold"]) .mh-cta-ic {stroke:#3A2300;flex:none}
+.etx-orig .sr-chev {flex:none;align-self:center;width:.62em;height:.62em;padding:.14em;box-sizing:content-box;border-radius:50%;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;color:color-mix(in srgb,var(--sr-b) 60%,var(--fg));background:color-mix(in srgb,var(--sr-a) 16%,transparent);transition:transform .25s var(--sr-ease),background .25s}
+.etx-orig[data-theme=dark] .sr-chev {color:color-mix(in srgb,var(--sr-a) 75%,#fff)}
+.etx-orig :is([class~="av-cat-art"],[class~="q-av-cat-art"]) .av-art {width:38px;height:38px;filter:drop-shadow(0 3px 3px color-mix(in srgb,var(--cc) 35%,transparent))}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-art {animation:av-pop .55s var(--av-spring)}
+@keyframes av-pop{0%{transform:scale(.78) rotate(-8deg)}to{transform:none}}
+.etx-orig .av-art * {transform-box:fill-box;transform-origin:center}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-t1 {animation:av-tile 2.6s ease-in-out infinite}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-t2 {animation:av-tile 2.6s ease-in-out .2s infinite}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-t3 {animation:av-tile 2.6s ease-in-out .4s infinite}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-t4 {animation:av-tile 2.6s ease-in-out .6s infinite}
+@keyframes av-tile{0%,70%,to{transform:none}80%{transform:scale(.82) rotate(8deg)}}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-drop {animation:av-drop 1.8s var(--av-ease) infinite}
+@keyframes av-drop{0%{transform:translateY(-6px);opacity:0}25%{opacity:1}60%,to{transform:translateY(4px);opacity:1}}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-fly {animation:av-fly 2s var(--av-ease) infinite}
+@keyframes av-fly{0%{transform:translate(-6px,8px) scale(.6);opacity:0}30%{opacity:1}70%,to{transform:none;opacity:1}}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-ant {animation:av-wig 1.6s ease-in-out infinite;transform-origin:bottom center}
+@keyframes av-wig{0%,to{transform:rotate(0)}25%{transform:rotate(-14deg)}75%{transform:rotate(14deg)}}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-eye {animation:av-blink 3s infinite}
+@keyframes av-blink{0%,92%,to{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.etx-orig .av-a-b1, .etx-orig .av-a-b2, .etx-orig .av-a-b3 {transform-origin:bottom center!important}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-b1 {animation:av-bar 1.8s ease-in-out infinite}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-b2 {animation:av-bar 1.8s ease-in-out .15s infinite}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-b3 {animation:av-bar 1.8s ease-in-out .3s infinite}
+@keyframes av-bar{0%,to{transform:scaleY(1)}50%{transform:scaleY(.72)}}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-spark {animation:av-twk 1.4s ease-in-out infinite}
+@keyframes av-twk{0%,to{transform:scale(1) rotate(0);opacity:1}50%{transform:scale(.55) rotate(45deg);opacity:.6}}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-hv {animation:av-bob 1.8s ease-in-out .45s infinite}
+@keyframes av-bob{0%,to{transform:none}50%{transform:translateY(-2.5px)}}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-lid {animation:av-lid 2.2s var(--av-spring) infinite;transform-origin:left bottom}
+@keyframes av-lid{0%,55%,to{transform:none}70%{transform:translateY(-4px) rotate(-8deg)}}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-dial {animation:av-spin 2.4s var(--av-ease) infinite}
+@keyframes av-spin{0%,30%{transform:rotate(0)}70%,to{transform:rotate(180deg)}}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-link {animation:av-flow 1.1s linear infinite}
+@keyframes av-flow{to{stroke-dashoffset:-10}}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-n1 {animation:av-pulse 1.8s ease-in-out infinite}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-n2 {animation:av-pulse 1.8s ease-in-out .5s infinite}
+@keyframes av-pulse{0%,to{transform:none}50%{transform:scale(1.18)}}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-cup {animation:av-cup 2.4s var(--av-spring) infinite;transform-origin:bottom center}
+@keyframes av-cup{0%,58%,to{transform:none}70%{transform:rotate(-6deg) translateY(-1.5px)}82%{transform:rotate(4deg)}}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-star {animation:av-star 2.4s var(--av-spring) infinite}
+@keyframes av-star{0%,55%,to{transform:none}72%{transform:scale(1.3) rotate(72deg)}}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-cap {animation:av-roll 2s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes av-roll{0%,to{transform:none}25%{transform:rotate(-11deg) translateX(-1px)}50%{transform:translateY(-3px)}75%{transform:rotate(11deg) translateX(1px)}}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-tix {animation:av-tix 2.2s var(--av-spring) infinite}
+@keyframes av-tix{0%,50%,to{transform:none}66%{transform:translate(1.5px,-2px) rotate(7deg)}}
+.etx-orig :is([class~="av-cat"],[class~="q-av-cat"]):is([class~="on"],[class~="q-on"]) .av-a-tick {animation:av-draw 2.2s var(--av-ease) infinite}
+@keyframes av-draw{0%,8%{stroke-dashoffset:1}45%,to{stroke-dashoffset:0}}
+.etx-orig :is([class~="inb-all"],[class~="q-inb-all"]) .inb-tickp {stroke-dasharray:22;stroke-dashoffset:0}
+.etx-orig :is([class~="inb-all"],[class~="q-inb-all"]):is([class~="go"],[class~="q-go"]) .inb-tickp:is([class~="b"],[class~="q-b"]) {animation-delay:.18s}
+.etx-orig :is([class~="inb-all"],[class~="q-inb-all"]):is([class~="go"],[class~="q-go"]) .inb-tickp {animation:inb-draw .5s ease-out both}
+@keyframes inb-draw{0%{stroke-dashoffset:22}}
+.etx-orig .inb-env-svg {position:absolute;left:0;bottom:0;width:150px;height:auto;overflow:visible;animation:inb-bob 4.5s ease-in-out infinite;filter:drop-shadow(0 14px 18px rgba(0,0,0,.35))}
+@keyframes inb-bob{50%{transform:translateY(-4px) rotate(-1.5deg)}}
+.etx-orig .inb-env-flap {transform-box:fill-box;transform-origin:50% 0;transition:transform .7s cubic-bezier(.5,0,.2,1.2)}
+.etx-orig :is([class~="inb-env"],[class~="q-inb-env"]):is([class~="open"],[class~="q-open"]) .inb-env-flap {transform:scaleY(-1);transition-delay:.1s}
+.etx-orig .inb-env-letter {transform:translateY(30px);transition:transform .8s var(--inb-spring) .1s}
+.etx-orig :is([class~="inb-env"],[class~="q-inb-env"]):is([class~="open"],[class~="q-open"]) .inb-env-letter {transform:translateY(-14px);transition-delay:.55s}
+.etx-orig .inb-env-seal {transform-box:fill-box;transform-origin:center;transition:transform .45s var(--inb-spring),opacity .3s}
+.etx-orig :is([class~="inb-env"],[class~="q-inb-env"]):is([class~="open"],[class~="q-open"]) .inb-env-seal {transform:translateY(-46px) scale(.2) rotate(-90deg);opacity:0}
+.etx-orig .inb-env-shine {animation:inb-shine 5s ease-in-out 1.2s infinite}
+@keyframes inb-shine{0%,70%{transform:skewX(-18deg) translateX(0)}to{transform:skewX(-18deg) translateX(230px)}}
+.etx-orig .inb-env-svg {z-index:1}
+.etx-orig .inb-hand {flex:none;color:#D6724E;animation:inb-nudge 2.4s ease-in-out infinite}
+@keyframes inb-nudge{0%,55%,to{transform:none}70%{transform:translateX(-5px) rotate(-6deg)}85%{transform:translateX(-1px)}}
+@media (max-width:400px) {
+  .etx-orig :is([class~="inb-env"],[class~="q-inb-env"]), .etx-orig .inb-env-svg {width:118px}
+}
+@media (min-width:1024px) {
+  .etx-orig .inb-env-svg {width:180px}
+}
+.etx-orig .ci-chest-sh {fill:rgba(97, 63, 43,.18)}
+.etx-orig .ci-lid {transform-box:view-box;transform-origin:12px 34px;transition:transform .25s}
+.etx-orig .ci-chest-in {opacity:0}
+.etx-orig :is([class~="ci-chest"],[class~="q-ci-chest"]):is([class~="closed"],[class~="q-closed"]):not(:disabled):hover .ci-lid {transform:translateY(-2px) rotate(-4deg)}
+.etx-orig :is([class~="ci-chest"],[class~="q-ci-chest"]):is([class~="open"],[class~="q-open"]) .ci-lid {transform:translate(-6px,-9px) rotate(-38deg);transition:transform .55s cubic-bezier(.3,1.8,.5,1) .05s}
+.etx-orig :is([class~="ci-chest"],[class~="q-ci-chest"]):is([class~="open"],[class~="q-open"]) .ci-chest-in {opacity:1;transition:opacity .2s .15s}
+.etx-orig .cc-svg {display:block;width:100%;height:100%;overflow:visible}
+.etx-orig .cc-floor {fill:rgba(150, 83, 50,.16);filter:blur(4px)}
+.etx-orig[data-theme=dark] .cc-floor {fill:rgba(0,0,0,.55)}
+.etx-orig .cc-db0 {stop-color:#FFFFFF;stop-opacity:.3}
+.etx-orig .cc-db1 {stop-color:#FAF6F2;stop-opacity:.18}
+.etx-orig .cc-db2 {stop-color:#F0E3D8;stop-opacity:.4}
+.etx-orig[data-theme=dark] .cc-db0 {stop-color:#EFC8B9;stop-opacity:.07}
+.etx-orig[data-theme=dark] .cc-db1 {stop-color:#EFC8B9;stop-opacity:.06}
+.etx-orig[data-theme=dark] .cc-db2 {stop-color:#EBDACC;stop-opacity:.2}
+.etx-orig .cc-cap-pill {fill:rgba(255,255,255,.94);stroke:rgba(72, 47, 32,.16);stroke-width:.6px}
+.etx-orig .cc-cap-t {font-weight:900;letter-spacing:-.035em;fill:#3B271B;font-feature-settings:"tnum";font-variant-numeric:tabular-nums}
+.etx-orig .cc-cap image {image-rendering:auto}
+.etx-orig .cc-beacon {transform-box:fill-box;transform-origin:center;opacity:.55;mix-blend-mode:screen}
+.etx-orig .cc-beacon:is([class~="on"],[class~="q-on"]) {animation:cc-beacon .32s ease-in-out infinite alternate}
+@keyframes cc-beacon{0%{opacity:.5;transform:scale(.9)}to{opacity:1;transform:scale(1.35)}}
+.etx-orig .cc-bulbs circle {transform-box:fill-box;transform-origin:center;mix-blend-mode:screen;animation:cc-bulb 1.8s ease-in-out calc(var(--i) * -.2s) infinite}
+.etx-orig .cc-bulbs:is([class~="fast"],[class~="q-fast"]) circle {animation-duration:.45s;animation-delay:calc(var(--i) * -.05s)}
+@keyframes cc-bulb{0%,to{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.15)}}
+.etx-orig .cc-chute-in {fill:#E6A23C;transition:opacity .35s}
+.etx-orig .cc-chute-glow, .etx-orig .cc-chute-in {opacity:0;mix-blend-mode:screen}
+.etx-orig .cc-chute-glow {transform-box:fill-box;transform-origin:center;transition:opacity .35s,transform .5s cubic-bezier(.3,1.5,.5,1);transform:scale(.6)}
+.etx-orig .cc-chute:is([class~="on"],[class~="q-on"]) .cc-chute-in {opacity:.55;animation:cc-chute .5s ease-in-out infinite alternate}
+.etx-orig .cc-chute:is([class~="on"],[class~="q-on"]) .cc-chute-glow {opacity:1;transform:scale(1)}
+@keyframes cc-chute{to{opacity:.9}}
+.etx-orig .cc-sparks path {fill:#fff;transform-box:fill-box;transform-origin:center;opacity:0;animation:cc-spark 3.2s ease-in-out calc(var(--i) * .7s) infinite;filter:drop-shadow(0 0 3px rgba(255,214,90,.9))}
+.etx-orig[data-theme=dark] .cc-sparks path {fill:#FFF3C4}
+@keyframes cc-spark{0%,62%,to{opacity:0;transform:scale(.2) rotate(0)}78%{opacity:1;transform:scale(1) rotate(45deg)}}
+.etx-orig :is([class~="ph-spin"],[class~="q-ph-spin"]) .cc-sparks path {animation-duration:1.1s}
+.etx-orig .cc-bulbs:is([class~="js"],[class~="q-js"]) circle {animation:none}
+.etx-orig .cc-halo1 {stop-color:#E1B8A4;stop-opacity:.34}
+.etx-orig[data-theme=dark] .cc-halo1 {stop-color:#D49B7E;stop-opacity:.5}
+.etx-orig .cc-sweep {opacity:0;transform-box:fill-box;transform-origin:center;transform:skewX(-18deg);animation:cc-sweep-idle 7s cubic-bezier(.45,0,.55,1) 2.5s infinite}
+.etx-orig .cc-sweep:is([class~="b"],[class~="q-b"]) {animation:none}
+@keyframes cc-sweep-idle{0%,84%{opacity:0;transform:translateX(0) skewX(-18deg)}87%{opacity:.5}97%{opacity:.5}to{opacity:0;transform:translateX(300px) skewX(-18deg)}}
+.etx-orig :is([class~="ph-spin"],[class~="q-ph-spin"]) .cc-sweep {animation:cc-sweep .58s cubic-bezier(.45,0,.55,1) .25s infinite}
+.etx-orig :is([class~="ph-spin"],[class~="q-ph-spin"]) .cc-sweep:is([class~="b"],[class~="q-b"]) {animation:cc-sweep .58s cubic-bezier(.45,0,.55,1) .5s infinite}
+@keyframes cc-sweep{0%{opacity:0;transform:translateX(0) skewX(-18deg)}18%,80%{opacity:.85}to{opacity:0;transform:translateX(300px) skewX(-18deg)}}
+.etx-orig[data-theme=dark] .cc-sweep {fill-opacity:.7}
+.etx-orig :is([class~="ph-spin"],[class~="q-ph-spin"]) .cc-sparks path {animation-duration:.9s}
+.etx-orig .gc-ticket {width:100%;height:100%;display:block;overflow:visible}
+.etx-orig .gc-hug-gift {position:absolute;left:50%;bottom:6px;width:40px;height:36px;margin-left:-20px;transform-origin:50% 100%;animation:gc-squeeze 3.2s ease-in-out infinite;filter:drop-shadow(0 4px 6px rgba(197, 119, 80,.3))}
+@keyframes gc-squeeze{0%,to{transform:rotate(-2deg) scale(1)}50%{transform:rotate(2deg) scale(1.06,.95)}}
+.etx-orig .wd-chev {color:var(--pw-sub);transition:transform .3s var(--pw-spring)}
+.etx-orig :is([class~="wd-rules"],[class~="q-wd-rules"]):is([class~="open"],[class~="q-open"]) .wd-chev {transform:rotate(180deg)}
+.etx-orig .tgo-defs {position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
+.etx-orig .s-lk1 {stop-color:var(--tgo-lk1)}
+.etx-orig .s-lk2 {stop-color:var(--tgo-lk2)}
+.etx-orig .tgo-medal {width:66px;height:79px;overflow:visible;display:block}
+.etx-orig .tgo-medal:is([class~="big"],[class~="q-big"]) {width:118px;height:142px}
+.etx-orig .tgo-rib path {stroke-linejoin:round}
+.etx-orig .tgo-medal :is([class~="r1"],[class~="q-r1"]), .etx-orig .tgo-medal :is([class~="r2"],[class~="q-r2"]) {fill:var(--tgo-lk2)}
+.etx-orig .tgo-medal :is([class~="r2"],[class~="q-r2"]) {filter:brightness(.94)}
+.etx-orig .tgo-medal:is([class~="g1"],[class~="q-g1"]):not(:is([class~="locked"],[class~="q-locked"])) :is([class~="r1"],[class~="q-r1"]) {fill:#DA8160}
+.etx-orig .tgo-medal:is([class~="g1"],[class~="q-g1"]):not(:is([class~="locked"],[class~="q-locked"])) :is([class~="r2"],[class~="q-r2"]) {fill:#CE5A30}
+.etx-orig .tgo-medal:is([class~="g2"],[class~="q-g2"]):not(:is([class~="locked"],[class~="q-locked"])) :is([class~="r1"],[class~="q-r1"]) {fill:#D49B7E}
+.etx-orig .tgo-medal:is([class~="g2"],[class~="q-g2"]):not(:is([class~="locked"],[class~="q-locked"])) :is([class~="r2"],[class~="q-r2"]) {fill:#C77D58}
+.etx-orig .tgo-medal:is([class~="g3"],[class~="q-g3"]):not(:is([class~="locked"],[class~="q-locked"])) :is([class~="r1"],[class~="q-r1"]) {fill:#FF7AB6}
+.etx-orig .tgo-medal:is([class~="g3"],[class~="q-g3"]):not(:is([class~="locked"],[class~="q-locked"])) :is([class~="r2"],[class~="q-r2"]) {fill:#E5559A}
+.etx-orig .tgo-medal:is([class~="g4"],[class~="q-g4"]):not(:is([class~="locked"],[class~="q-locked"])) :is([class~="r1"],[class~="q-r1"]) {fill:#3AA76D}
+.etx-orig .tgo-medal:is([class~="g4"],[class~="q-g4"]):not(:is([class~="locked"],[class~="q-locked"])) :is([class~="r2"],[class~="q-r2"]) {fill:#0C8456}
+.etx-orig .tgo-ring-tr {fill:none;stroke:var(--tgo-soft);stroke-width:3}
+.etx-orig .tgo-ring-fl {fill:none;stroke:url(#tgRing);stroke-width:3;stroke-linecap:round;stroke-dasharray:1;transition:stroke-dashoffset 1.1s var(--tgo-out)}
+.etx-orig .tgo-medal:is([class~="ready"],[class~="q-ready"]) .tgo-ring-fl {stroke:var(--tgo-gold)}
+.etx-orig .tgo-medal:is([class~="claimed"],[class~="q-claimed"]) .tgo-ring-tr {stroke:color-mix(in srgb,var(--tgo-vio) 30%,transparent)}
+.etx-orig .tgo-ros {stroke:rgba(255,255,255,.55);stroke-width:1;stroke-linejoin:round}
+.etx-orig .tgo-medal:is([class~="locked"],[class~="q-locked"]) .tgo-ros {stroke:var(--tgo-line)}
+.etx-orig .tgo-disc {fill:rgba(255,255,255,.24);stroke:rgba(255,255,255,.55);stroke-width:1.2}
+.etx-orig .tgo-medal:is([class~="locked"],[class~="q-locked"]) .tgo-disc {fill:color-mix(in srgb,var(--tgo-card) 70%,transparent);stroke:var(--tgo-line)}
+.etx-orig .tgo-num {font-size:19px;font-weight:850;letter-spacing:-.03em;fill:#fff;font-feature-settings:"tnum";font-variant-numeric:tabular-nums}
+.etx-orig .tgo-medal:is([class~="ready"],[class~="q-ready"]) .tgo-num {fill:#7C4A03}
+.etx-orig .tgo-medal:is([class~="locked"],[class~="q-locked"]) .tgo-num {fill:var(--tgo-lknum)}
+.etx-orig .tgo-stars path {fill:#fff;opacity:.95}
+.etx-orig .tgo-medal:is([class~="ready"],[class~="q-ready"]) .tgo-stars path {fill:#8A5200}
+.etx-orig .tgo-medal:is([class~="locked"],[class~="q-locked"]) .tgo-stars path {fill:var(--tgo-lknum);opacity:.6}
+.etx-orig .tgo-lock circle {fill:var(--tgo-card);stroke:var(--tgo-line);stroke-width:1.2}
+.etx-orig .tgo-lock rect {fill:var(--tgo-lknum)}
+.etx-orig .tgo-lock path {fill:none;stroke:var(--tgo-lknum);stroke-width:1.6;stroke-linecap:round}
+.etx-orig .tgo-shine {fill:rgba(255,255,255,.55);opacity:0}
+.etx-orig .tgo-medal:is([class~="ready"],[class~="q-ready"]) .tgo-shine {animation:tgo-shine 2.8s ease-in-out infinite}
+.etx-orig .tgo-medal:is([class~="claimed"],[class~="q-claimed"]):is([class~="big"],[class~="q-big"]) .tgo-shine {animation:tgo-shine 1.2s ease-out .2s 1 both}
+@keyframes tgo-shine{0%{opacity:0;transform:rotate(25deg) translateX(0)}12%{opacity:1}45%,to{opacity:0;transform:rotate(25deg) translateX(110px)}}
+.etx-orig :is([class~="tgo-item"],[class~="q-tgo-item"]):is([class~="ready"],[class~="q-ready"]) .tgo-medal {animation:tgo-bob 1.8s ease-in-out infinite;filter:drop-shadow(0 6px 10px rgba(224,138,0,.45))}
+@keyframes tgo-bob{0%,to{transform:translateY(0) rotate(0)}25%{transform:translateY(-3px) rotate(-3deg)}75%{transform:translateY(-3px) rotate(3deg)}}
+.etx-orig :is([class~="tgo-item"],[class~="q-tgo-item"]):is([class~="claimed"],[class~="q-claimed"]) .tgo-medal {filter:drop-shadow(0 6px 10px rgba(222, 143, 115,.3))}
+.etx-orig .tm-net {display:block;width:100%;height:auto;max-width:420px;justify-self:center;overflow:visible}
+.etx-orig .tm-net-e {fill:none;stroke-width:2;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:tm-draw .7s var(--tm-out) forwards;animation-delay:var(--d)}
+.etx-orig .tm-net-e:is([class~="l1"],[class~="q-l1"]) {stroke:color-mix(in srgb,var(--tm-l1) 55%,transparent)}
+.etx-orig .tm-net-e:is([class~="l2"],[class~="q-l2"]) {stroke:color-mix(in srgb,var(--tm-l2) 45%,transparent)}
+.etx-orig .tm-net-e:is([class~="l3"],[class~="q-l3"]) {stroke:color-mix(in srgb,var(--tm-l3) 55%,transparent)}
+@keyframes tm-draw{to{stroke-dashoffset:0}}
+.etx-orig .tm-net-n {transform-box:view-box;opacity:0;animation:tm-pop .55s var(--tm-spring) forwards;animation-delay:var(--d)}
+@keyframes tm-pop{0%{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+.etx-orig .tm-net-n circle {fill:var(--tm-card);stroke-width:2;stroke-dasharray:3 3}
+.etx-orig .tm-net-n:is([class~="l1"],[class~="q-l1"]) circle {stroke:var(--tm-l1)}
+.etx-orig .tm-net-n:is([class~="l2"],[class~="q-l2"]) circle {stroke:var(--tm-l2)}
+.etx-orig .tm-net-n:is([class~="l3"],[class~="q-l3"]) circle {stroke:var(--tm-l3)}
+.etx-orig .tm-net-n:is([class~="on"],[class~="q-on"]) circle {stroke-dasharray:none}
+.etx-orig .tm-net-n:is([class~="on"],[class~="q-on"]):is([class~="l1"],[class~="q-l1"])>circle:first-child {fill:var(--tm-l1)}
+.etx-orig .tm-net-n:is([class~="on"],[class~="q-on"]):is([class~="l2"],[class~="q-l2"])>circle:first-child {fill:var(--tm-l2)}
+.etx-orig .tm-net-n:is([class~="on"],[class~="q-on"]):is([class~="l3"],[class~="q-l3"])>circle:first-child {fill:var(--tm-l3)}
+.etx-orig .tm-net-you text {font-size:10.5px;font-weight:800;letter-spacing:.08em;fill:#fff}
+.etx-orig .tm-net-halo {fill:none;stroke:var(--tm-vio);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:tm-halo 2.6s ease-out infinite}
+@keyframes tm-halo{0%{transform:scale(.85);opacity:.7}to{transform:scale(1.5);opacity:0}}
+.etx-orig .tm-net-p {fill:var(--tm-gold);stroke:#fff;stroke-width:1.2;opacity:0;transform-box:fill-box;transform-origin:center;animation:tm-packet 2.1s var(--tm-out) infinite}
+@keyframes tm-packet{0%{opacity:0;transform:translate(0) scale(.6)}15%{opacity:1;transform:translate(0) scale(1)}85%{opacity:1}to{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.7)}}
+.etx-orig .tm-chair {width:82px;height:auto;flex:none;margin-bottom:6px}
+.etx-orig .tm-chair :is([class~="bk"],[class~="q-bk"]) {fill:color-mix(in srgb,var(--tm-vio) 28%,var(--tm-card))}
+.etx-orig .tm-chair :is([class~="arm"],[class~="q-arm"]) {fill:color-mix(in srgb,var(--tm-vio) 42%,var(--tm-card))}
+.etx-orig .tm-chair :is([class~="st"],[class~="q-st"]) {fill:color-mix(in srgb,var(--tm-sky) 30%,var(--tm-card))}
+.etx-orig .tm-chair :is([class~="lg"],[class~="q-lg"]) {fill:color-mix(in srgb,var(--tm-ink) 35%,var(--tm-card))}
+.etx-orig .tm-chair:is([class~="l"],[class~="q-l"]) {transform:rotate(-4deg)}
+.etx-orig .tm-chair:is([class~="r"],[class~="q-r"]) {transform:rotate(4deg) scaleX(-1)}
+@media (prefers-reduced-motion:reduce) {
+  .etx-orig .tm-net-n {animation:none;opacity:1;transform:none}
+  .etx-orig .tm-net-e {stroke-dashoffset:0}
+  .etx-orig .tm-net-e, .etx-orig .tm-net-halo, .etx-orig .tm-net-p {animation:none}
+  .etx-orig .tm-net-p {display:none}
+}
+.etx-orig .me-chip {width:46px;height:34px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.35))}
+.etx-orig .me-chev {flex:none;color:var(--me-dim);transition:transform .35s var(--me-spring),color .2s}

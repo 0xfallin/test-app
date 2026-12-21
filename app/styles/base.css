@@ -1,0 +1,15 @@
+/* EmotradeX custom app design system — shared foundation */
+
+html, body { margin: 0; padding: 0; }
+html body { font-family: var(--font-display), "Geist", "Geist Fallback", system-ui, -apple-system, "Segoe UI", sans-serif; }
+
+/* ---------- App shell ---------- */
+
+/* ---------- Primitives ---------- */
+
+@keyframes ap-spin { to { transform: rotate(360deg); } }
+
+@keyframes ap-pop { from { opacity: 0; transform: translateY(14px) scale(.97); } }
+
+@keyframes ap-toast-in { from { opacity: 0; transform: translateY(12px) scale(.96); } }
+

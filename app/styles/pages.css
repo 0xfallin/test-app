@@ -1,0 +1,39 @@
+/* ---------- Dashboard / Home ---------- */
+
+@keyframes ap-float { 50% { transform: translateY(-7px); } }
+
+@keyframes ap-coin { 50% { transform: translateY(-9px) rotate(10deg); } }
+
+/* ---------- Robots showroom ---------- */
+
+/* Robot detail */
+
+/* ---------- Positions / my fleet ---------- */
+
+/* ---------- Top-up / checkout ---------- */
+
+/* ---------- Withdrawals / payout wallets ---------- */
+
+/* ---------- Daily check-in ---------- */
+.ci-hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(220px, .65fr); gap: 20px; align-items: center; margin-bottom: 4px; overflow: hidden; position: relative; background: radial-gradient(80% 120% at 100% 0%, rgba(255, 194, 58, .16), transparent 55%), radial-gradient(70% 110% at 0% 100%, rgba(212, 155, 126, .14), transparent 55%), var(--ap-card-bg); }
+
+/* ---------- Lucky capsule ---------- */
+
+@keyframes ap-cap-wobble { 50% { transform: rotate(2deg) translateY(-2px); } }
+@keyframes ap-cap-bounce { from { transform: translateY(0) rotate(0); } to { transform: translateY(-12px) rotate(25deg); } }
+
+/* ---------- Activity ---------- */
+
+/* ---------- Referral / team ---------- */
+
+/* ---------- Gift codes ---------- */
+
+/* ---------- Notifications ---------- */
+
+/* ---------- Responsive for member pages ---------- */
+@media (max-width: 960px) {
+
+  .ci-hero { grid-template-columns: 1fr; }
+
+}
+

@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "EmotradeX",
+  "short_name": "EmotradeX",
+  "description": "Meet your robots. Hire a robot, earn daily payouts, and withdraw to GCash, Maya, or GoTyme.",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F7FE",
+  "theme_color": "#FFFFFF",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    { "src": "/brand/emotradex-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/brand/emotradex-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/brand/emotradex-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/brand/emotradex-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
